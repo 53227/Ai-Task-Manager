@@ -1,0 +1,15 @@
+{
+  "name": "ai-task-manager",
+  "version": "1.0.0",
+  "description": "Beginner-friendly full-stack task manager",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["task-manager", "express", "vanilla-js"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
